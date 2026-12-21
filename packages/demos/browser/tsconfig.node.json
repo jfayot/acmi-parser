@@ -4,8 +4,7 @@
     "skipLibCheck": true,
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "allowSyntheticDefaultImports": true,
-    "types": ["./src/types.d.ts"]
+    "allowSyntheticDefaultImports": true
   },
   "include": ["vite.config.ts"]
 }

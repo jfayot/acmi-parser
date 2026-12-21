@@ -44,6 +44,8 @@ jobs:
         run: pnpm build:parser
 
       - name: Build browser demo
+        env:
+          CESIUM_ION_TOKEN: ${{ secrets.CESIUM_ION_TOKEN }}
         run: pnpm -F demo-browser build:pages
 
       - name: Upload Pages artifact

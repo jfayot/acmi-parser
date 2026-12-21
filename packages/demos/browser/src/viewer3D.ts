@@ -1,23 +1,25 @@
 import {
-  CallbackProperty,
   Cartesian3,
-  CesiumWidget,
   ClockRange,
   Color,
-  Entity,
-  EntityCollection,
   HermitePolynomialApproximation,
   JulianDate,
-  ModelGraphics,
   Quaternion,
   QuaternionSpline,
+  TimeInterval,
+  TimeIntervalCollection,
+  TrackingReferenceFrame,
+} from "@cesium/core";
+import {
+  CallbackProperty,
+  CesiumWidget,
+  Entity,
+  EntityCollection,
+  ModelGraphics,
   SampledPositionProperty,
   ScreenSpaceEventType,
   type ScreenSpaceEventHandler,
   Terrain,
-  TimeInterval,
-  TimeIntervalCollection,
-  TrackingReferenceFrame,
 } from "@cesium/engine";
 import dayjs from "dayjs";
 import duration from "dayjs/plugin/duration";
